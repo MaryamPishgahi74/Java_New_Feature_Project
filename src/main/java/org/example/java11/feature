@@ -1,0 +1,52 @@
+java 11
+
+String class
+----------------
+--isBlank
+--lines
+--strip
+--stripLeading
+--stripTrailing
+--repeat
+
+Files
+-----------------
+--readString
+--writeString
+
+Collection
+----------------
+--toArray function in collection interface
+
+Static 'not' method in Predicate
+-----------------
+--negate method in isBlank
+--advantage of method reference
+
+HTTP Client
+-----------------
+--introduced in java 9 and now is standard
+--improvement like performance and http1 & 2
+
+
+Running java file directory
+---------------------------
+
+---------------------------
+var(java 10)
+--local variable
+--declare any datatype
+--explicit initialization
+--compile time
+
+--NOT :
+-----global variable
+-----can not use as generic type
+-----without explicit initialization
+-----method parameter
+-----method return value
+
+--use case;
+-----reduce number of import
+-----more readable variable name
+-----space???

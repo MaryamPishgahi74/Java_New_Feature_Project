@@ -1,0 +1,29 @@
+Java 21
+
+Record de-constructor in pattern matching
+---------------------
+--record : immutable data class(java 17)
+--pattern matching : improvement for instanceof operator (java 17)
+
+
+Switch case pattern matching
+-------------------------------
+--introduce in java 17 - stable in java 21
+--support (pattern matching)
+--support (null pattern matching)
+
+
+Virtual thread
+-----------------------------
+-link : https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html#GUID-DC4306FC-D6C1-48CC-AECE-48C32C1A8DAA
+--lightweight thread -> improve concurrently application
+--java.lang.thread
+---platform thread
+--wrapper for OS thread
+--life time of platform thread = OS thread
+--limited
+---virtual thread
+--life time of virtual thread != OS
+--java run time maps a large number of virtual threads to a small number of OS threads
+---Virtual threads are suitable for running tasks thar speed most of the time blocked
+---virtual threads are not faster threads | they increase scalability

@@ -1,0 +1,39 @@
+Java 17
+
+Pattern matching
+---------------------------
+--java 14 preview - java 16 stable feature
+--instanceOf operator
+--pattern matching for switch (preview)
+
+Records
+----------------------------
+--java 14 preview - java 16 stable feature
+--immutable data class(class that keep data in it)
+--traditional way
+--final - private field
+--constructor with all param
+--getter
+--equals and hashcode
+--toString
+--static variable and method
+--normal method
+
+
+Sealed classes & interfaces
+-----------------------------
+--inheritance for code reuse
+--final class & package private class
+--more inheritance control
+--allow define permitted subtypes - allow implement & extend
+
+def:
+##super class widely accessible but not widely extensible
+
+New keyword
+---------
+--new modifiers : sealed, non-sealed, permits
+---rules:
+----permitted subclass must explicitly extend the sealed class
+----permitted subclass must define a modifier: final , sealed , or non-sealed.
+--compatible with records because they are final
